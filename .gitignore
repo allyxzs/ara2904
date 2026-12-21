@@ -1,0 +1,23 @@
+# Local guardian data & exports (local-first: never commit personal logs)
+*.local.json
+ara2904-export*.json
+incident-log*.md
+fridge-log*.csv
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Node (tests run with plain node tests/run.mjs; no deps expected)
+node_modules/
+npm-debug.log*
+
+# Misc
+.env
+.env.*
+!.env.example
+*.log
